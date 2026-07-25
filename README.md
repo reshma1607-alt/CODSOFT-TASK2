@@ -2,6 +2,9 @@
 
 A modern and responsive AI SaaS Landing Page built using HTML5, CSS3, and JavaScript.
 
+Official Site:-
+https://reshma1607-alt.github.io/CODSOFT-Task2/
+
 ## 🌟 Features
 
 - Responsive Design
